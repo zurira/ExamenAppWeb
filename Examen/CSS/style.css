@@ -1,0 +1,88 @@
+.titulo{
+    color: rgb(4, 24, 78);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: 40px;
+}
+
+.subtitulo{
+    color: rgb(11, 11, 161);
+    font-size: 30px;
+}
+
+.mensaje{
+    color: red;
+}
+
+.btnguardar{
+    background-color: blueviolet;
+    border-color: blueviolet;
+    color: white;
+    font-weight: bold;
+    width: 100px;
+    height: 30px;
+    border-radius: 8px;
+    margin-bottom: 200px;
+}
+
+.btnguardar:hover{
+    background-color:purple;
+    border-color: purple;
+    color: white;
+    font-weight: bold;
+    width: 100px;
+    height: 30px;
+}
+
+.menu{
+    background-color: rgb(127, 193, 255);
+    width: 260px;
+    height: 30px;
+    text-align: left;
+    position: fixed;
+}
+
+a{
+    color: black;
+    padding-left: 20px;
+}
+
+body{
+    background-color: rgb(158, 215, 238);
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 50px;
+}
+
+label{
+    font-weight: bold;
+    font-size: 20px;
+}
+
+input{
+    background-color: rgb(226, 241, 255);
+    border-color: rgb(226, 241, 255);
+}
+
+.nombre{
+    width: 250px;
+    height: 30px;
+}
+
+.email{
+    width: 250px;
+    height: 30px;
+}
+
+.edad{
+    width: 250px;
+    height: 30px;
+}
+
+.pais{
+    width: 250px;
+    height: 30px;
+}

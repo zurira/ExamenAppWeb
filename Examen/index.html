@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examen</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <header>
+        <h1 class="titulo">Examen</h1>
+        <nav class="menu">
+            <a href="#formulario">Formulario</a>
+            <a href="#datosguardados">Datos guardados</a>
+        </nav>
+    </header>
+    <main>
+        <section id="formulario">
+            <h2 class="subtitulo">Formulario</h2>
+            <form>
+                <label>Nombre:</label>
+                <input type="text" class="nombre" minlength="3" maxlength="25" required>
+
+                <label >Correo electronico:</label>
+                <input type="email" class="email" minlength="3" maxlength="25" required>
+
+                <label >Edad:</label>
+                <input type="number" class="edad" required>
+
+                <label>Paìs:</label>
+                <input type="text" class="pais" minlength="3" maxlength="25" required>
+            </form>
+            <p id="mensaje" class="mensaje"></p>
+            <button class="btnguardar">Guardar</button>
+        </section>
+        <section id="datosguardados">
+            <h2 class="subtitulo">Datos guardados</h2>
+            <p class="datoguardado"></p>
+            <p class="datoguardado2"></p>
+            <p class="datoguardado3"></p>
+            <p class="datoguardado4"></p>
+        </section>
+    </main>
+    <footer>Todos los derechos reservados</footer>
+    <script src="JS/app.js"></script>
+</body>
+</html>
